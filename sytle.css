@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #e0c3fc);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 92vw;
+  max-width: 420px;
+  background: #ffeef6;
+  border-radius: 24px;
+  padding: 22px 18px 26px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.18);
+}
+
+.card img {
+  width: 70%;
+  max-width: 260px;
+  height: auto;
+  margin: 10px auto 14px;
+  display: block;
+  transition: opacity 0.3s ease;
+}
+
+h2 {
+  font-size: 1.25rem;
+  color: #5a1a3d;
+  margin: 10px 0 6px;
+}
+
+p {
+  font-size: 1rem;
+  color: #e75480;
+  font-weight: 600;
+  margin: 6px 0 12px;
+}
+
+.buttons {
+  display: flex;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+button {
+  flex: 1;
+  min-height: 52px;
+  font-size: 1.05rem;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.yes {
+  background: linear-gradient(135deg, #ff4d79, #ff7aa2);
+  color: white;
+  box-shadow: 0 6px 15px rgba(255,77,121,0.45);
+}
+
+.no {
+  background: #555;
+  color: white;
+}
+
+/* NO button shrinking */
+.no.shrink-1 { transform: scale(0.8); }
+.no.shrink-2 { transform: scale(0.6); }
+.no.shrink-3 { transform: scale(0.4); }
+
+.no.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* YES button enlarge */
+.yes.enlarge {
+  transform: scale(1.25);
+}
+
+/* Final screen */
+.card.success {
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+}
